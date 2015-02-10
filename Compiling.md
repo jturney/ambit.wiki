@@ -39,7 +39,7 @@ Change into the ctf directory and copy one of the templates from the mkfiles dir
     % cd ctf
     % cp mkfiles/config.mk.linux config.mk
 
-If needed, edit the config.mk file to fit your system. Compile Cyclop.
+If needed, edit the config.mk file to fit your system. You may need to modify the math library variables to match your system. Lastly, compile Cyclop.
 
     % make
 
@@ -73,6 +73,6 @@ For a debug version with the Cyclops distributed backend and LAPACK functionalit
 
 The MPI compiler (`mpicxx`) is expected to be found in your path. It is assumed that the path given to the `--cyclops` option there is a `lib` directory with `libctf.a` and an `include` directory with `ctf.hpp`. Likewise, for the path given for `--elemental` there exists `libEl.a` and an `include` directory with `El.h` and `El.hpp`. The locations for Cyclops and Elemental given in the example above are specific to my computer.
 
-Upon successful setup simple call `make`:
+Upon successful setup, simply call `make`:
 
     % make
