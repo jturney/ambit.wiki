@@ -1,12 +1,12 @@
 # Prerequisites
 
-`tensor` requests a C++11 capable compiler. Additional requirements include:
+`tensor` requires a C++11 capable compiler. Other requirements include:
 
-* Boost 1.55
+* Boost 1.55+
 * CMake 3
-* Python 2.6+, if compiling the Python interface (we additionally require Boost.Python).
+* Python 2.6+, if compiling the Python interface, additionally require Boost.Python.
 
-If compiling the distributed backend the following are additional requirements:
+If compiling the distributed backend the following are necessary:
 
 * MPI
 * [Cyclops](https://github.com/solomonik/ctf)
