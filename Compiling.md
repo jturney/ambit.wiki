@@ -49,7 +49,7 @@ Clone the Elemental repository:
 
     % git clone --recursive https://github.com/elemental/Elemental.git
 
-Using CMake, configure Elemental for compilation. Elemental defaults to creating shared libraries at this time we require static libraries (`BUILD_SHARED_LIBS=OFF`). For testing purposes set `CMAKE_BUILD_TYPE=PureDebug`. Also, ensure your MPI compilers are locatable in your path.
+Using CMake, configure Elemental for compilation. Elemental defaults to creating shared libraries at this time we require static libraries (`BUILD_SHARED_LIBS=OFF`). For testing purposes, set `CMAKE_BUILD_TYPE=PureDebug`. Also, ensure the MPI compilers can be found in your path.
 
     % cmake -DBUILD_SHARED_LIBS=OFF -DCMAKE_BUILD_TYPE=PureDebug
 
@@ -71,7 +71,7 @@ For a debug version with the Cyclops distributed backend and LAPACK functionalit
 
     % setup --type=debug --mpi --cyclops=/Users/jturney/Build/ctf --elemental=/Users/jturney/Build/elemental/pure_debug
 
-The MPI compiler (`mpicxx`) is expected to be in your path. It is assumed that the path given to the `--cyclops` option there is a `lib` directory with `libctf.a` and an `include` directory with `ctf.hpp`. Likewise, for the path given for `--elemental` there exists `libEl.a` and an `include` directory with `El.h` and `El.hpp`.
+The MPI compiler (`mpicxx`) is expected to be found in your path. It is assumed that the path given to the `--cyclops` option there is a `lib` directory with `libctf.a` and an `include` directory with `ctf.hpp`. Likewise, for the path given for `--elemental` there exists `libEl.a` and an `include` directory with `El.h` and `El.hpp`. The locations for Cyclops and Elemental given in the example above are specific to my computer.
 
 Upon successful setup simple call `make`:
 
