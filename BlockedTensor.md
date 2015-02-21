@@ -7,13 +7,15 @@ Orbital spaces can be created with the class static functions `BlockedTensor::ad
 
     BlockedTensor::add_mo_space("o","i,j,k,l",{0,1,2,3,4},AlphaSpin);
     BlockedTensor::add_mo_space("v","a,b,c,d",{5,6,7,8,9},AlphaSpin);
+    BlockedTensor::add_mo_space("O","I,J,K,L",{0,1,2,3,4},BetaSpin);
+    BlockedTensor::add_mo_space("V","A,B,C,D",{5,6,7,8,9},BetaSpin);
 
-`BlockedTensor::add_mo_space` require a list of indices associated with a space ("i,j,k,l"), the list of orbitals that belong to this space ({0,1,2,3,4}), and the spin type (AlphaSpin).  The only restriction that applies to the list of orbitals is that the entries must be greater or equal to zero.  The orbital list can be noncontiguous and a orbital can be included in two spaces.  However, orbitals that belong to two sets are best treated as a third MO space and by defining appropriate composite spaces.
+`BlockedTensor::add_mo_space` require a list of indices associated with a space ("i,j,k,l"), the list of orbitals that belong to this space ({0,1,2,3,4}), and the spin type (AlphaSpin/BetaSpin).  The only restriction that applies to the list of orbitals is that the entries must be greater or equal to zero.  The orbital list can be noncontiguous and a orbital can be included in two spaces.  However, orbitals that belong to two sets are best treated as a third MO space and by defining appropriate composite spaces.
 
 Composite spaces are defined via `BlockedTensor::add_composite_mo_space` and can combine any number of elementary MO spaces.  For example, the following code defines the occupied and virtual spaces and a general space ("g" that contains the union of these two spaces:
 
-    BlockedTensor::add_mo_space("o","i,j,k,l",{0,1,2,3,4},AlphaSpin);
-    BlockedTensor::add_mo_space("v","a,b,c,d",{5,6,7,8,9},AlphaSpin);
+    BlockedTensor::add_mo_space("o","i,j,k,l",{0,1,2,3,4},SpinFree);
+    BlockedTensor::add_mo_space("v","a,b,c,d",{5,6,7,8,9},SpinFree);
     BlockedTensor::add_composite_mo_space("g","p,q,r,s,t",{"o","v"});
 
 The following example defines the core, active, and virtual spaces and from these three composite spaces (general, core + active, active + virtual) are defined.
