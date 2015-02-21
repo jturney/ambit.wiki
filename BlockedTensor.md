@@ -1,6 +1,7 @@
 # Introduction #
 The BlockedTensor class extends the capabilities of the Tensor class by adding semantic information about the tensor indices and stores a collection of tensors that represent blocks of a larger tensor.
 
+# Using BlockedTensor #
 ## Defining orbital spaces ##
 
 Orbital spaces can be created with the class static functions `BlockedTensor::add_mo_space` and `BlockedTensor::add_composite_mo_space`.  For example, the following code defines the space of alpha occupied ("o") and virtual ("v") orbitals:
