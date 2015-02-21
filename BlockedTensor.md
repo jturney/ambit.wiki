@@ -27,4 +27,4 @@ The following example defines the core, active, and virtual spaces and from thes
     BlockedTensor::add_composite_mo_space("ca","m,n",{"c","a"});
     BlockedTensor::add_composite_mo_space("av","e,f",{"a","v"});
 
-Orbital spaces can be reset using the static function `BlockedTensor::reset_mo_spaces();`.
+Orbital spaces can be reset using the static function `BlockedTensor::reset_mo_spaces()`.
