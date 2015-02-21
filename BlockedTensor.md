@@ -21,8 +21,8 @@ The following example defines the core, active, and virtual spaces and from thes
     BlockedTensor::add_mo_space("c","i,j,k,l",{0,1,2},AlphaSpin);
     BlockedTensor::add_mo_space("a","u,v",{3,4},AlphaSpin);
     BlockedTensor::add_mo_space("v","a,b,c,d",{5,6,7,8,9},AlphaSpin);
-    BlockedTensor::add_composite_mo_space("g","p,q,r,s,t",{"o","a","v"});
-    BlockedTensor::add_composite_mo_space("ca","m,n",{"o","a"});
-    BlockedTensor::add_composite_mo_space("av","e,f",{"o","a"});
+    BlockedTensor::add_composite_mo_space("g","p,q,r,s,t",{"c","a","v"});
+    BlockedTensor::add_composite_mo_space("ca","m,n",{"c","a"});
+    BlockedTensor::add_composite_mo_space("av","e,f",{"a","v"});
 
 Orbital spaces can be reset using the static function `BlockedTensor::reset_mo_spaces();`.
