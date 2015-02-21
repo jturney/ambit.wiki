@@ -8,7 +8,7 @@ Orbital spaces can be created with the class static functions `BlockedTensor::ad
     BlockedTensor::add_mo_space("o","i,j,k,l",{0,1,2,3,4},AlphaSpin);
     BlockedTensor::add_mo_space("v","a,b,c,d",{5,6,7,8,9},AlphaSpin);
 
-`BlockedTensor::add_mo_space` will also require a list of indices associated with a space ("i,j,k,l"), the list of orbitals that belong to this space ({0,1,2,3,4}), and the spin type (AlphaSpin/BetaSpin).
+`BlockedTensor::add_mo_space` will also require a list of indices associated with a space ("i,j,k,l"), the list of orbitals that belong to this space ({0,1,2,3,4}), and the spin type (AlphaSpin).
 
 Composite spaces can be defined via `BlockedTensor::add_composite_mo_space`.  For example, the following code defines the occupied and virtual spaces and a general space ("g" that contains the union of these two spaces:
 
