@@ -1,5 +1,5 @@
 # Introduction #
-The BlockedTensor class extends the capabilities of the Tensor class by adding semantic information about the tensor indices and stores a collection of tensors that represent blocks of a larger tensor.
+A BlockedTensor object stores a collection of tensors that represent blocks of a larger tensor.  In addition, the BlockedTensor class extends the capabilities of the Tensor class by adding semantic information about the tensor indices.  
 
 # Using BlockedTensor #
 ## Defining orbital spaces ##
