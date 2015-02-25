@@ -36,5 +36,14 @@ BlockedTensors can be build using the `BlockedTensor::build()` function.  For ex
 
     BlockedTensor F = BlockedTensor::build(kCore,"F",{"oo","ov","vo"});
 
-builds a tensor with three blocks.  The `build` function requires to specify the type of tensor (kCore,kDisk,etc.), a label ("F"), and a list of blocks to allocate. 
+builds a tensor with three blocks.  The `build` function requires to specify the type of tensor (kCore,kDisk,etc.), a label ("F"), and a list of blocks to allocate.  BlockedTensors with blocks of different rank are not allowed:
+
+    BlockedTensor F = BlockedTensor::build(kCore,"H",{"oo","ov","vo","vvvv"});  // Fails at runtime
+
+## Filling up and accessing elements of a BlockedTensor ##
+
+One of the strengths of the ambit library is that it provides a unified interface to various tensor libraries.  In order to maintain generality, the preferred way to access or modify the elements of a tensor is by iterators.  Ambit provides two type of iterator functions for the BlockedTensor class.
+
+
+
 
