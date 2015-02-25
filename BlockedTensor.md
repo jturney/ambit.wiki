@@ -29,3 +29,12 @@ The following example defines the core, active, and virtual spaces and from thes
     BlockedTensor::add_composite_mo_space("av","e,f",{"a","v"});
 
 Orbital spaces can be reset using the static function `BlockedTensor::reset_mo_spaces()`.
+
+## Building BlockedTensors ##
+
+BlockedTensors can be build using the `BlockedTensor::build()` function.  For example,
+
+    BlockedTensor F = BlockedTensor::build(kCore,"F",{"oo","ov","vo"});
+
+builds a tensor with three blocks.  The `build` function requires to specify the type of tensor (kCore,kDisk,etc.), a label ("F"), and a list of blocks to allocate. 
+
