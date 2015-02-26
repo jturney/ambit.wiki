@@ -2,3 +2,4 @@ Ambit is a C++ library for the implementation of tensor product calculations. Th
 
 * [[Compiling tensor|Compiling]]
 * [[Blocked tensors|BlockedTensor]]
+* [[Psi4 plugin|Psi4]]
