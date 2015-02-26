@@ -45,10 +45,9 @@ builds a tensor with three blocks.  The `build` function requires to specify the
 One of the strengths of the ambit library is that it provides a unified interface to various tensor libraries.  In order to maintain generality, the preferred way to access or modify the elements of a tensor is by iterators.  Ambit provides two type of iterator functions for the BlockedTensor class, `iterate` and `citerate`.  The latter is a constant iterator and is not allowed to change the values of the tensor elements.
 These iterators take a functor or a lambda with two arguments.  For example, to fill up a tensor with random numbers between 0 and 1 we can just pass a lambda that assigns a random number to `value`:
 
-    F.iterate([](const std::vector<size_t>& indices,double& value){
+    F.iterate([](const std::vector<size_t>& indices,const std::vector<SpinType>& indices,double& value){
         value = double(std::rand())/double(RAND_MAX);
     });
     F.print(stdout);
-
 
 
