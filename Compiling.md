@@ -1,6 +1,6 @@
 # Prerequisites
 
-`tensor` requires a C++11 capable compiler. Other requirements include:
+Ambit requires a C++11 capable compiler. Other requirements include:
 
 * Boost 1.55+
 * CMake 3
@@ -57,9 +57,9 @@ Once successfully configured compile:
 
     % make
 
-# Compiling tensor
+# Compiling ambit
 
-Use the `setup` script found in the top source directory of `tensor`. For compiling a simple serial, debug version of the library use:
+Use the `setup` script found in the top source directory of `ambit`. For compiling a simple serial, debug version of the library use:
 
     % setup --type=debug
 
