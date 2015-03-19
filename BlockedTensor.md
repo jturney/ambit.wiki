@@ -62,10 +62,9 @@ Ambit has been designed to simplify the evaluation of tensor contractions.  Cons
 
     R["ia"] -= T1["kc"] * V["kaic"];
 
-Contractions assume Einstein's notation, where repeated indices that appear only on the right hand side of the equation are summed.  However, Ambit also supports Hadamard indices, that is, contractions with indices that appear both on the left and right of an equation.
+Contractions assume Einstein's notation, where repeated indices that appear only on the right hand side of the equation are summed.  However, Ambit also supports Hadamard indices, that is, contractions with indices that appear both on the left and right of an equation.  For example, the following contraction performs an element-wise multiplication of the tensors `R1` and `Denominator`:
 
     T["ia"] = R1["ia"] * Denominator["ia"];
-
 
 
 
