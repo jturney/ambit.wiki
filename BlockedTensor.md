@@ -55,7 +55,7 @@ These iterators take a functor or a lambda with three arguments: 1) the indices 
 Ambit has been designed to simplify the evaluation of tensor contractions.  Consider the T1-V contraction found in the T1 residual equations of the CCSD method.  In ambit this contribution can be coded up as
 
     BlockedTensor T1 = BlockedTensor::build(kCore, "T1", {"ov"});
-    BlockedTensor V = BlockedTensor::build(kCore, "F", {"vv"});
+    BlockedTensor V = BlockedTensor::build(kCore, "V", {"ovov"});
     BlockedTensor R = BlockedTensor::build(kCore, "R", {"ov"});
 
     //  Fill T1 and V
