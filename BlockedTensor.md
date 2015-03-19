@@ -34,7 +34,7 @@ Orbital spaces can be reset using the static function `BlockedTensor::reset_mo_s
 
 BlockedTensors can be build using the `BlockedTensor::build()` function.  For example,
 
-    BlockedTensor F = BlockedTensor::build(kCore,"F",{"oo","ov","vo"});
+    BlockedTensor F = BlockedTensor::build(kCore,"F",{"oo","ov","vv"});
 
 builds a tensor with three blocks.  The `build` function requires to specify the type of tensor (kCore,kDisk,etc.), a label ("F"), and a list of blocks to allocate.  BlockedTensors with blocks of different rank are not allowed:
 
@@ -49,5 +49,22 @@ These iterators take a functor or a lambda with three arguments: 1) the indices 
         value = double(std::rand())/double(RAND_MAX);
     });
     F.print(stdout);
+
+## Tensor contractions ##
+
+Ambit has been designed to simplify the evaluation of tensor contractions.  Consider the T1-V contraction found in the T1 residual equations of the CCSD method.  In ambit this contribution can be coded up as
+
+    BlockedTensor T1 = BlockedTensor::build(kCore, "T1", {"ov"});
+    BlockedTensor V = BlockedTensor::build(kCore, "F", {"vv"});
+    BlockedTensor R = BlockedTensor::build(kCore, "R", {"ov"});
+
+    //  Fill T1 and V
+
+    R["ia"] -= T1["kc"] * V["kaic"];
+
+
+
+
+
 
 
