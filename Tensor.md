@@ -36,7 +36,7 @@ These iterators take a functor or a lambda with three arguments: 1) the indices 
 
 Ambit greatly simplifies tensor contraction operations.  In tensor contractions we distinguish two types of indices: 1) Einstein indices, repeated only twice on the right-hand-side of a tensor equation, and 2) Hadamard indices, repeated more than twice.  Einstein indices appear, for example, when building the Fock matrix:
 
-    //  Fill Fock with one-electron integrals
+    //  Fill the Fock matrix with one-electron integrals
     F("m,n") = H("m,n");
     //  Add the contribution from the two-electron integrals
     F("m,n") += D("r,s") * (2.0 * g("m,n,r,s") - g("m,r,n,s"));
@@ -49,7 +49,7 @@ Notice that all tensor indices are separated by a comma.  Ambit also accepts the
 In this case each string like ``"mnrs"`` is converted automatically to ``"m,n,r,s"``.
 Notice that it is possible to use any string of characters to represent tensor indices.  For example, the previous example can be also written as:
 
-    //  Fill Fock with one-electron integrals
+    //  Fill the Fock matrix with one-electron integrals
     F("mu,nu") = H("mu,nu");
     //  Add the contribution from the two-electron integrals
     F("mu,nu") += D("rho,sigma") * (2.0 * g("mu,nu,rho,sigma") - g("mu,rho,nu,sigma"));
