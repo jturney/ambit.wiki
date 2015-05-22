@@ -18,4 +18,4 @@ The last argument passed to the `Tensor::build()` function is a `std::vector<siz
 
     Tensor A = Tensor::build(kDisk, "A", {10, 20, 30, 40});
 
-builds a four-dimensional tensor stored on disk.
+builds a four-dimensional tensor stored on disk.  Notice that all dimensions must be greater than zero.
