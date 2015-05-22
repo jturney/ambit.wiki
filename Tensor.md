@@ -38,12 +38,12 @@ Ambit greatly simplifies tensor contraction operations.  In tensor contractions 
 
     //  Fill Fock with one-electron integrals
     F("m,n") = H("m,n");
-   //  Add the contribution from the two-electron integrals
+    //  Add the contribution from the two-electron integrals
     F("m,n") += D("r,s") * (2.0 * g("m,n,r,s") - g("m,r,n,s"));
 
 Notice that all tensor indices are separated by a comma.  Ambit also accepts the shortened version:
 
-   //  Add the contribution from the two-electron integrals
+    //  Add the contribution from the two-electron integrals
     F("mn") += D("rs") * (2.0 * g("mnrs") - g("mrns"));
 
 In this case each string like ``"mnrs"`` is converted automatically to ``"m,n,r,s"``.
@@ -51,6 +51,5 @@ Notice that it is possible to use any string of characters to represent tensor i
 
     //  Fill Fock with one-electron integrals
     F("mu,nu") = H("mu,nu");
-   //  Add the contribution from the two-electron integrals
+    //  Add the contribution from the two-electron integrals
     F("mu,nu") += D("rho,sigma") * (2.0 * g("mu,nu,rho,sigma") - g("mu,rho,nu,sigma"));
-
