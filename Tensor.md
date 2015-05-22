@@ -10,9 +10,9 @@ Tensors can be build using the `Tensor::build()` function.  For example,
 
 builds an in-core tensor labeled "A" of rank 2 and dimensions (1000,1000).  The `build` function requires to specify the type of tensor.  The available options are
 
-    1 `kCore`, an in-core tensor
-    2 `kDisk`, a disk cachable tensor
-    3 `kDistributed`, a tensor suitable for parallel distributed computing
+* `kCore`, an in-core tensor
+* `kDisk`, a disk cachable tensor
+* `kDistributed`, a tensor suitable for parallel distributed computing
 
 The last argument passed to the `Tensor::build()` function is a `std::vector<size_t>` vector with the dimensions of each tensor index.  For example,
 
