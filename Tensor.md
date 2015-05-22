@@ -16,6 +16,6 @@ builds an in-core tensor labeled "A" of rank 2 and dimensions (1000,1000).  The 
 
 The last argument passed to the `Tensor::build()` function is a `std::vector<size_t>` vector with the dimensions of each tensor index.  For example,
 
-    Tensor A = Tensor::build(kCore, "A", {10, 20, 30, 40});
+    Tensor A = Tensor::build(kDisk, "A", {10, 20, 30, 40});
 
-builds a four-dimensional tensor.
+builds a four-dimensional tensor stored on disk.
